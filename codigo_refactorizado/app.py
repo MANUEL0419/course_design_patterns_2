@@ -19,3 +19,10 @@ api.add_resource(FavoritesResource, '/favorites')
 
 if __name__ == '__main__':
     app.run(debug=True)
+
+
+#pureba de cambios hechos al proyecto principal, para validar la informacion cargadagit -segundo cambio realiado a en el repositorio remoto.
+
+#pureba de cambios hechos al proyecto principal, para validar la informacion cargadagit -segundo cambio realiado a en el repositorio remoto.
+
+#pureba de cambios hechos al proyecto principal, para validar la informacion cargadagit -segundo cambio realiado a en el repositorio remoto.
